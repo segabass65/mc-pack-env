@@ -1,7 +1,9 @@
-<h1 align="center">
-  <img src="assets/icon.png" width="256"><br/>
-  Minecraft Pack Environment 📦
-</h1>
+<div align="center">
+  <h1>
+    <img src="assets/icon.png" width="256"><br>
+    Minecraft Pack Environment 📦
+  </h1>
+</div>
 
 A development environment and template designed to automate the<!--
 --> packaging process for Minecraft resource packs and data packs.
