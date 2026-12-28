@@ -2,30 +2,35 @@
 name = "PACK NAME"
 version = "PACK VERSION"
 
-license = "PACK LICENSE"
+license = "PACK LICENSE"    # Recommended
 readme-files = [
-  "README.md",
+  "README.md",    # Recommended
   "modrinth.md",    # Optional
   "curseforge.md",    # Optional
 ]
-license-files = ["LICENSE"]
+license-files = ["src/LICENSE"]    # Recommended create this
 
 [project.dirs]
 assets = "assets"
 packs = "packs"
 src = "src"
 
-# Optional
-# [[project.authors]]
-# name = "PACK AUTHOR"
-# email = "PACK AUTHOR'S EMAIL"
+# Recommended
+[[project.authors]]
+name = "PACK AUTHOR"
+email = "PACK AUTHOR'S EMAIL"
 
 # Optional
-# [project.urls]
-# Author = "PACK AUTHOR URL"
-# Repository = "PACK REPOSITORY URL"
-# Modrinth = " PACK MODRINTH URL"
-# CurseForge = "PACK CURSEFORGE URL"
+[project.urls]
+Author = "PACK AUTHOR URL"
+Repository = "PACK REPOSITORY URL"
+Modrinth = " PACK MODRINTH URL"
+CurseForge = "PACK CURSEFORGE URL"
+
+# Optional
+[tool.mc-pack-env]
+license = "MIT"
+license-files = ["LICENSE"]
 
 # Keep this
 [[tool.mc-pack-env.authors]]
