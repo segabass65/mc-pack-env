@@ -1,6 +1,6 @@
 <div align="center">
   <h1>
-    <img src="assets/icon.png" width="256"><br>
+    <img src="assets/share/icon.png" width="256"><br>
     Minecraft Pack Environment 📦
   </h1>
 </div>

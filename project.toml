@@ -1,8 +1,19 @@
 [project]
 name = "PACK NAME"
 version = "PACK VERSION"
-packs-dir = "packs"
-src-dir = "src"
+
+license = "PACK LICENSE"
+readme-files = [
+  "README.md",
+  "modrinth.md",    # Optional
+  "curseforge.md",    # Optional
+]
+license-files = ["LICENSE"]
+
+[project.dirs]
+assets = "assets"
+packs = "packs"
+src = "src"
 
 # Optional
 # [[project.authors]]
