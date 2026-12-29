@@ -1,7 +1,7 @@
 {
   description = ''
-    📦 Automated packaging environment and
-    template for Minecraft resource and data packs
+    📦 Automated packaging environment and template for Minecraft resource and
+    data packs
   '';
 
   inputs = {
