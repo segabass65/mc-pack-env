@@ -22,7 +22,8 @@ This repository uses [Nix](https://nixos.org) to provide a consistent<!--
 
 ### ✍️ Manual Installation (Alternative)
 If you prefer not to use Nix, or if you are on a system that doesn't<!--
---> support it, you can install all the required tools manually. You will need:
+--> support it, you can install all the required tools manually. You will<!--
+--> need:
 
 * [GNU Make](https://ftp.gnu.org/gnu/make/) – For automating the packaging<!--
 --> process.
@@ -67,6 +68,6 @@ This repository is licensed under the [MIT License](LICENSE).
 * **The Environment:** This **license applies** strictly to the automation<!--
 --> scripts and configurations provided by the author.
 * **Your Content:** This **license does not apply** to any resource packs,<!--
---> data packs, textures, or models that you create. Everything you add for<!--
---> your packs belongs entirely to you. You are free to distribute your<!--
---> packs under any license you choose.
+--> data packs, textures, or models that you create. Everything you add<!--
+--> for your packs belongs entirely to you. You are free to distribute<!--
+--> your packs under any license you choose.
